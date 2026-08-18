@@ -3,7 +3,7 @@
 TaskFlow is an assignment-ready Android to-do application built with the bare
 React Native CLI and TypeScript. It pairs a polished mobile client with a secure
 Node.js/Express/MongoDB API. Every core and optional item from the supplied brief
-is implemented; see [ASSIGNMENT_CHECKLIST.md](ASSIGNMENT_CHECKLIST.md).
+is implemented.
 
 ## Highlights
 
@@ -125,9 +125,7 @@ npm.cmd run deploy:check
 ## Production deployment
 
 The selected production stack is Railway for the Node/Express API and MongoDB
-Atlas for persistence. Configuration, credential placeholders, Atlas networking
-requirements, local CLI deployment without GitHub, and final APK wiring are in
-[RAILWAY_ATLAS_DEPLOYMENT.md](RAILWAY_ATLAS_DEPLOYMENT.md). Real credentials are
+Atlas for persistence. Real credentials are
 stored only in Railway variables and are rejected if missing in production.
 
 ## Build the APK
