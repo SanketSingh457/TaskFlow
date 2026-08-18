@@ -1,0 +1,15 @@
+diff --git a/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt b/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt
+index 9d45e44..7212345 100644
+--- a/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt
++++ b/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt
+@@ -67,6 +67,10 @@ else()
+   )
+ endif()
+ 
++# React Native 0.82+ merged libraries do not propagate the C++ runtime on
++# Windows/NDK 27. Link it explicitly for the generated Fabric target.
++target_link_libraries(${LIB_TARGET_NAME} c++_shared)
++
+ target_include_directories(
+   ${CMAKE_PROJECT_NAME}
+   PUBLIC
