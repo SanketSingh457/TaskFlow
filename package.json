@@ -1,0 +1,21 @@
+{
+  "name": "taskflow-assignment",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix mobile install",
+    "test": "npm --prefix backend test && npm --prefix mobile test",
+    "test:e2e": "npm --prefix backend run test:e2e",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix mobile run typecheck",
+    "lint": "npm --prefix backend run lint && npm --prefix mobile run lint",
+    "verify": "npm run typecheck && npm run lint && npm run test",
+    "deploy:check": "npm run verify && npm --prefix backend run build",
+    "backend:dev": "npm --prefix backend run dev",
+    "mobile:start": "npm --prefix mobile run start",
+    "android": "npm --prefix mobile run android",
+    "apk": "cd mobile/android && build-local.cmd assembleRelease"
+  },
+  "engines": {
+    "node": ">=22.11.0"
+  }
+}
